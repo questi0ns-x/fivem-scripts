@@ -1,21 +1,6 @@
 # NoNPC-JR
 
-<p align="center">
-  <a href="https://github.com/jrstudios/NoNPC-JR/releases">
-    <img src="https://img.shields.io/github/v/release/jrstudios/NoNPC-JR?include_prereleases&style=flat" alt="Latest Release">
-  </a>
-  <a href="https://github.com/jrstudios/NoNPC-JR/stargazers">
-    <img src="https://img.shields.io/github/stars/jrstudios/NoNPC-JR?style=flat" alt="Stars">
-  </a>
-  <a href="https://github.com/jrstudios/NoNPC-JR/issues">
-    <img src="https://img.shields.io/github/issues/jrstudios/NoNPC-JR?style=flat" alt="Issues">
-  </a>
-  <a href="https://github.com/jrstudios/NoNPC-JR/blob/main/LICENSE">
-    <img src="https://img.shields.io/github/license/jrstudios/NoNPC-JR?style=flat" alt="License">
-  </a>
-</p>
-
-> FiveM script to completely remove NPCs, traffic, and random events from GTA V servers. Optimized for roleplay servers.
+FiveM script to completely remove NPCs, traffic, and random events from GTA V servers. Optimized for roleplay servers.
 
 ## Features
 
@@ -76,22 +61,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 # NoNPC-JR (Español)
 
-<p align="center">
-  <a href="https://github.com/jrstudios/NoNPC-JR/releases">
-    <img src="https://img.shields.io/github/v/release/jrstudios/NoNPC-JR?include_prereleases&style=flat" alt="Última Versión">
-  </a>
-  <a href="https://github.com/jrstudios/NoNPC-JR/stargazers">
-    <img src="https://img.shields.io/github/stars/jrstudios/NoNPC-JR?style=flat" alt="Estrellas">
-  </a>
-  <a href="https://github.com/jrstudios/NoNPC-JR/issues">
-    <img src="https://img.shields.io/github/issues/jrstudios/NoNPC-JR?style=flat" alt="Issues">
-  </a>
-  <a href="https://github.com/jrstudios/NoNPC-JR/blob/main/LICENSE">
-    <img src="https://img.shields.io/github/license/jrstudios/NoNPC-JR?style=flat" alt="Licencia">
-  </a>
-</p>
-
-> Script FiveM para eliminar completamente NPCs, tráfico y eventos aleatorios de GTA V en tu servidor de rol.
+Script FiveM para eliminar completamente NPCs, tráfico y eventos aleatorios de GTA V en tu servidor de rol.
 
 ## Características
 
@@ -150,4 +120,4 @@ Este proyecto está bajo la Licencia MIT - consulta el archivo [LICENSE](LICENSE
 
 ---
 
-<p align="center">Made with ❤️ by JR Studios | Hecho con ❤️ por JR Studios</p>
+Made with ❤️ by JR Studios
