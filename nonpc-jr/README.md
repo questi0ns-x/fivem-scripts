@@ -55,7 +55,7 @@ This project is licensed under the MIT License.
 ## Support
 
 - Report bugs: [Issues](https://github.com/questi0ns-x/fivem-scripts/issues)
-- Discord: [JR Studios](https://discord.gg/jrstudios)
+- Discord: [JR Studios](https://discord.gg/YjnqHs9Jvz)
 
 ---
 
@@ -116,7 +116,7 @@ Este proyecto está bajo la Licencia MIT.
 ## Soporte
 
 - Reportar errores: [Issues](https://github.com/questi0ns-x/fivem-scripts/issues)
-- Discord: [JR Studios](https://discord.gg/jrstudios)
+- Discord: [JR Studios](https://discord.gg/YjnqHs9Jvz)
 
 ---
 
