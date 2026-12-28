@@ -23,3 +23,7 @@ Scripts ligeros para servidores de **FiveM**. Cada carpeta es un recurso indepen
    ```
    (con el nombre de la carpeta | using the folder name)
 3. Reinicia el servidor | Restart the server
+
+## Licencia | License
+
+[MIT](LICENSE)
