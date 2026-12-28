@@ -14,11 +14,11 @@ FiveM script to completely remove NPCs, traffic, and random events from GTA V se
 
 ## Installation
 
-1. Download the latest release from [Releases](https://github.com/jrstudios/NoNPC-JR/releases)
-2. Extract `NoNPC-JR` folder to your FiveM server resources
+1. Download or clone [fivem-scripts](https://github.com/questi0ns-x/fivem-scripts)
+2. Copy the `nonpc-jr` folder into your FiveM server `resources/`
 3. Add to your `server.cfg`:
 ```
-ensure NoNPC-JR
+ensure nonpc-jr
 ```
 
 ## Requirements
@@ -50,11 +50,11 @@ Currently no configurable options. Script works out of the box.
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License.
 
 ## Support
 
-- Report bugs: [Issues](https://github.com/jrstudios/NoNPC-JR/issues)
+- Report bugs: [Issues](https://github.com/questi0ns-x/fivem-scripts/issues)
 - Discord: [JR Studios](https://discord.gg/jrstudios)
 
 ---
@@ -75,11 +75,11 @@ Script FiveM para eliminar completamente NPCs, tráfico y eventos aleatorios de 
 
 ## Instalación
 
-1. Descarga la última versión desde [Releases](https://github.com/jrstudios/NoNPC-JR/releases)
-2. Extrae la carpeta `NoNPC-JR` en los recursos de tu servidor FiveM
+1. Descarga o clona [fivem-scripts](https://github.com/questi0ns-x/fivem-scripts)
+2. Copia la carpeta `nonpc-jr` en `resources/` de tu servidor FiveM
 3. Añade a tu `server.cfg`:
 ```
-ensure NoNPC-JR
+ensure nonpc-jr
 ```
 
 ## Requisitos
@@ -111,11 +111,11 @@ Actualmente sin opciones configurables. El script funciona directamente.
 
 ## Licencia
 
-Este proyecto está bajo la Licencia MIT - consulta el archivo [LICENSE](LICENSE) para más detalles.
+Este proyecto está bajo la Licencia MIT.
 
 ## Soporte
 
-- Reportar errores: [Issues](https://github.com/jrstudios/NoNPC-JR/issues)
+- Reportar errores: [Issues](https://github.com/questi0ns-x/fivem-scripts/issues)
 - Discord: [JR Studios](https://discord.gg/jrstudios)
 
 ---
